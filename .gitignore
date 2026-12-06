@@ -6,3 +6,8 @@
 /out-GameOriginalImagePack/
 /release/
 /build-logs/
+
+# Local build-local.sh caches and outputs
+/.local-build/
+/DoL-ModLoader-*.zip
+/GameOriginalImagePack.mod.zip
