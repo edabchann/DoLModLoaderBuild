@@ -586,7 +586,7 @@ if (-not $SkipInit) {
         Write-Info '所有子模块都已是最新版本'
     }
 
-    Write-Step '获取 SC2 (Lyoko-Jeremie/sugarcube-2_Vrelnir @ TS2)'
+    Write-Step '获取 SC2 (edabchann/sugarcube-2_Vrelnir @ TS2)'
     if (Test-Path -LiteralPath (Join-Path $Sc2Dir '.git')) {
         Invoke-External -FilePath $GitExe -Arguments @('-C', $Sc2Dir, 'fetch', '--depth', '1', 'origin', 'TS2', '--force') -WorkingDirectory $RepoRoot
         Invoke-External -FilePath $GitExe -Arguments @('-C', $Sc2Dir, 'checkout', '--force', 'FETCH_HEAD') -WorkingDirectory $RepoRoot
@@ -594,12 +594,12 @@ if (-not $SkipInit) {
     else {
         Remove-DirIfExists $Sc2Dir
         Invoke-External -FilePath $GitExe -Arguments @('clone', '--branch', 'TS2', '--single-branch', '--depth', '1',
-            'https://github.com/Lyoko-Jeremie/sugarcube-2_Vrelnir.git', 'SC2') -WorkingDirectory $RepoRoot
+            'https://github.com/edabchann/sugarcube-2_Vrelnir.git', 'SC2') -WorkingDirectory $RepoRoot
     }
     Write-Ok 'SC2 就绪'
 
     if (-not $SkipGameOriginalImagePack) {
-        Write-Step '获取 GameOriginalImagePack (Lyoko-Jeremie/GameOriginalImagePackMod @ master)'
+        Write-Step '获取 GameOriginalImagePack (edabchann/GameOriginalImagePackMod @ master)'
         if (Test-Path -LiteralPath (Join-Path $GopDir '.git')) {
             Invoke-External -FilePath $GitExe -Arguments @('-C', $GopDir, 'fetch', '--depth', '1', 'origin', 'master', '--force') -WorkingDirectory $RepoRoot
             Invoke-External -FilePath $GitExe -Arguments @('-C', $GopDir, 'checkout', '--force', 'FETCH_HEAD') -WorkingDirectory $RepoRoot
@@ -607,7 +607,7 @@ if (-not $SkipInit) {
         else {
             Remove-DirIfExists $GopDir
             Invoke-External -FilePath $GitExe -Arguments @('clone', '--branch', 'master', '--single-branch', '--depth', '1',
-                'https://github.com/Lyoko-Jeremie/GameOriginalImagePackMod', 'ModLoader/mod/GameOriginalImagePack') -WorkingDirectory $RepoRoot
+                'https://github.com/edabchann/GameOriginalImagePackMod', 'ModLoader/mod/GameOriginalImagePack') -WorkingDirectory $RepoRoot
         }
         Write-Ok 'GameOriginalImagePack 就绪'
     }

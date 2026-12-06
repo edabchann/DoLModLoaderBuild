@@ -66,7 +66,7 @@ jobs:
       - name: SugarCube-2
         uses: actions/checkout@v6
         with:
-          repository: Lyoko-Jeremie/sugarcube-2_Vrelnir
+          repository: edabchann/sugarcube-2_Vrelnir
           path: SC2
           ref: TS2
           #submodules: recursive
@@ -116,7 +116,7 @@ jobs:
           yarn run build:webpack
           node "${{ github.workspace }}/ModLoader/dist-insertTools/packModZip.js" "boot.json"
       - name: Copy ModSubUiAngularJs
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/
           source: ${{ github.workspace }}/ModLoader/mod/ModSubUiAngularJs/ModSubUiAngularJs.mod.zip
@@ -131,7 +131,7 @@ jobs:
           yarn run build:webpack
           node "${{ github.workspace }}/ModLoader/dist-insertTools/packModZip.js" "boot.json"
       - name: Copy ModLoaderGui
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/
           source: ${{ github.workspace }}/ModLoader/mod/ModLoaderGui/ModLoaderGui.mod.zip
@@ -148,14 +148,14 @@ jobs:
           node "${{ github.workspace }}/ModLoader/dist-insertTools/packModZip.js" "boot.json"
           node "${{ github.workspace }}/ModLoader/dist-insertTools/packModZip.js" "boot-core.json"
       - name: Copy ImageLoaderHook
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/
           source: ${{ github.workspace }}/ModLoader/mod/ImageLoaderHook/ModLoader DoL ImageLoaderHook.mod.zip
           destBase: ${{ github.workspace }}/ModLoader/out
           target: ${{ github.workspace }}/ModLoader/out
       - name: Copy ImageLoaderHook
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/
           source: ${{ github.workspace }}/ModLoader/mod/ImageLoaderHook/ModLoader ImageLoaderHookCore.mod.zip
@@ -170,7 +170,7 @@ jobs:
           yarn run build:webpack
           node "${{ github.workspace }}/ModLoader/dist-insertTools/packModZip.js" "boot.json"
       - name: Copy CheckGameVersion
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/
           source: ${{ github.workspace }}/ModLoader/mod/CheckGameVersion/CheckGameVersion.mod.zip
@@ -185,7 +185,7 @@ jobs:
           yarn run build:webpack
           node "${{ github.workspace }}/ModLoader/dist-insertTools/packModZip.js" "boot.json"
       - name: Copy Diff3WayMerge
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/
           source: ${{ github.workspace }}/ModLoader/mod/Diff3WayMerge/Diff3WayMerge.mod.zip
@@ -200,7 +200,7 @@ jobs:
           yarn run build:webpack
           node "${{ github.workspace }}/ModLoader/dist-insertTools/packModZip.js" "boot.json"
       - name: Copy DoLTimeWrapperAddon
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/
           source: ${{ github.workspace }}/ModLoader/mod/DoLTimeWrapperAddon/DoLTimeWrapperAddon.mod.zip
@@ -215,7 +215,7 @@ jobs:
           yarn run build:webpack
           node "${{ github.workspace }}/ModLoader/dist-insertTools/packModZip.js" "boot.json"
       - name: Copy ModdedClothesAddon
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/
           source: ${{ github.workspace }}/ModLoader/mod/ModdedClothesAddon/ModdedClothesAddon.mod.zip
@@ -230,7 +230,7 @@ jobs:
           yarn run build:webpack
           node "${{ github.workspace }}/ModLoader/dist-insertTools/packModZip.js" "boot.json"
       - name: Copy ModdedFeatsAddon
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/
           source: ${{ github.workspace }}/ModLoader/mod/ModdedFeatsAddon/ModdedFeatsAddon.mod.zip
@@ -245,7 +245,7 @@ jobs:
           yarn run build:webpack
           node "${{ github.workspace }}/ModLoader/dist-insertTools/packModZip.js" "boot.json"
       - name: Copy ModdedHairAddon
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/
           source: ${{ github.workspace }}/ModLoader/mod/ModdedHairAddon/ModdedHairAddon.mod.zip
@@ -260,7 +260,7 @@ jobs:
           yarn run build:webpack
           node "${{ github.workspace }}/ModLoader/dist-insertTools/packModZip.js" "boot.json"
       - name: Copy ConflictChecker
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/
           source: ${{ github.workspace }}/ModLoader/mod/ConflictChecker/ConflictChecker.mod.zip
@@ -275,7 +275,7 @@ jobs:
           yarn run build:webpack
           node "${{ github.workspace }}/ModLoader/dist-insertTools/packModZip.js" "boot.json"
       - name: Copy SweetAlert2Mod
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/
           source: ${{ github.workspace }}/ModLoader/mod/SweetAlert2Mod/SweetAlert2Mod.mod.zip
@@ -290,7 +290,7 @@ jobs:
           yarn run build:webpack
           node "${{ github.workspace }}/ModLoader/dist-insertTools/packModZip.js" "boot.json"
       - name: Copy I18nTweeList
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/
           source: ${{ github.workspace }}/ModLoader/mod/I18nTweeList/I18nTweeList.mod.zip
@@ -305,7 +305,7 @@ jobs:
           yarn run build:webpack
           node "${{ github.workspace }}/ModLoader/dist-insertTools/packModZip.js" "boot.json"
       - name: Copy I18nScriptList
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/
           source: ${{ github.workspace }}/ModLoader/mod/I18nScriptList/I18nScriptList.mod.zip
@@ -320,7 +320,7 @@ jobs:
           yarn run build:webpack
           node "${{ github.workspace }}/ModLoader/dist-insertTools/packModZip.js" "boot.json"
       - name: Copy ReplacePatch
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/
           source: ${{ github.workspace }}/ModLoader/mod/ReplacePatch/ReplacePatcher.mod.zip
@@ -335,7 +335,7 @@ jobs:
           yarn run build:webpack
           node "${{ github.workspace }}/ModLoader/dist-insertTools/packModZip.js" "boot.json"
       - name: Copy TweePrefixPostfixAddon
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/
           source: ${{ github.workspace }}/ModLoader/mod/TweePrefixPostfixAddon/TweePrefixPostfixAddon.mod.zip
@@ -352,7 +352,7 @@ jobs:
           yarn run build:webpack
           node "${{ github.workspace }}/ModLoader/dist-insertTools/packModZip.js" "boot.json"
       - name: Copy TweeReplacerLinker
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/
           source: ${{ github.workspace }}/ModLoader/mod/TweeReplacerLinker/TweeReplacerLinker.mod.zip
@@ -367,7 +367,7 @@ jobs:
           yarn run build:webpack
           node "${{ github.workspace }}/ModLoader/dist-insertTools/packModZip.js" "boot.json"
       - name: Copy TweeReplacer
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/
           source: ${{ github.workspace }}/ModLoader/mod/TweeReplacer/TweeReplacer.mod.zip
@@ -382,7 +382,7 @@ jobs:
           yarn run build:webpack
           node "${{ github.workspace }}/ModLoader/dist-insertTools/packModZip.js" "boot.json"
       - name: Copy I18nTweeReplacer
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/
           source: ${{ github.workspace }}/ModLoader/mod/I18nTweeReplacer/I18nTweeReplacer.mod.zip
@@ -397,7 +397,7 @@ jobs:
           yarn run build:webpack
           node "${{ github.workspace }}/ModLoader/dist-insertTools/packModZip.js" "boot.json"
       - name: Copy CheckDoLCompressorDictionaries
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/
           source: ${{ github.workspace }}/ModLoader/mod/CheckDoLCompressorDictionaries/CheckDoLCompressorDictionaries.mod.zip
@@ -412,7 +412,7 @@ jobs:
           yarn run build:webpack
           node "${{ github.workspace }}/ModLoader/dist-insertTools/packModZip.js" "boot.json"
       - name: Copy ModuleCssReplacer
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/
           source: ${{ github.workspace }}/ModLoader/mod/ModuleCssReplacer/ModuleCssReplacer.mod.zip
@@ -427,7 +427,7 @@ jobs:
           yarn run build:webpack
           node "${{ github.workspace }}/ModLoader/dist-insertTools/packModZip.js" "boot.json"
       - name: Copy BeautySelectorAddon
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/
           source: ${{ github.workspace }}/ModLoader/mod/BeautySelectorAddon/BeautySelectorAddon.mod.zip
@@ -439,7 +439,7 @@ jobs:
         run: |
           node "${{ github.workspace }}/ModLoader/dist-insertTools/packModZip.js" "boot.json"
       - name: Copy DoLHookWidget
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/
           source: ${{ github.workspace }}/ModLoader/mod/DoLHookWidget/DoLHookWidget.mod.zip
@@ -454,7 +454,7 @@ jobs:
           yarn run build:webpack
           node "${{ github.workspace }}/ModLoader/dist-insertTools/packModZip.js" "boot.json"
       - name: Copy DoLLinkButtonFilter
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/
           source: ${{ github.workspace }}/ModLoader/mod/DoLLinkButtonFilter/DoLLinkButtonFilter.mod.zip
@@ -469,7 +469,7 @@ jobs:
           yarn run build:webpack
           node "${{ github.workspace }}/ModLoader/dist-insertTools/packModZip.js" "boot.json"
       - name: Copy HookMacroRng
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/
           source: ${{ github.workspace }}/ModLoader/mod/HookMacroRng/HookMacroRng.mod.zip
@@ -484,7 +484,7 @@ jobs:
           yarn run build:webpack
           node "${{ github.workspace }}/ModLoader/dist-insertTools/packModZip.js" "boot.json"
       - name: Copy ImageLoaderHook2BeautySelectorAddon
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/
           source: ${{ github.workspace }}/ModLoader/mod/ImageLoaderHook2BeautySelectorAddon/ImageLoaderHook2BeautySelectorAddon.mod.zip
@@ -495,7 +495,7 @@ jobs:
       - name: Checkout GameOriginalImagePack
         uses: actions/checkout@v6
         with:
-          repository: Lyoko-Jeremie/GameOriginalImagePackMod
+          repository: edabchann/GameOriginalImagePackMod
           path: ${{ github.workspace }}/ModLoader/mod/GameOriginalImagePack
           ref: master
           #submodules: recursive
@@ -529,7 +529,7 @@ jobs:
           mkdir ${{ github.workspace }}/out-GameOriginalImagePack
       - name: Copy GameOriginalImagePack
         if: runner.os == 'Windows'
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/ModLoader/mod/GameOriginalImagePack/
           source: ${{ github.workspace }}/ModLoader/mod/GameOriginalImagePack/GameOriginalImagePack.mod.zip
@@ -538,33 +538,33 @@ jobs:
       # ========= make GameOriginalImagePack ok =========
 
       - name: Copy dist-BeforeSC2
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           source: ${{ github.workspace }}/ModLoader/dist-BeforeSC2/**/*
           target: ${{ github.workspace }}/ModLoader/out/dist-BeforeSC2/
       - name: Copy dist-BeforeSC2-comp
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           source: ${{ github.workspace }}/ModLoader/dist-BeforeSC2-comp/**/*
           target: ${{ github.workspace }}/ModLoader/out/dist-BeforeSC2-comp/
       - name: Copy dist-BeforeSC2-comp-babel
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           source: ${{ github.workspace }}/ModLoader/dist-BeforeSC2-comp-babel/**/*
           target: ${{ github.workspace }}/ModLoader/out/dist-BeforeSC2-comp-babel/
       - name: Copy dist-ForSC2
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           source: ${{ github.workspace }}/ModLoader/dist-ForSC2/**/*
           target: ${{ github.workspace }}/ModLoader/out/dist-ForSC2/
       - name: Copy dist-insertTools
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           source: ${{ github.workspace }}/ModLoader/dist-insertTools/**/*
           target: ${{ github.workspace }}/ModLoader/out/dist-insertTools/
 
       - name: Copy README.md
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           source: ${{ github.workspace }}/ModLoader/README.md
           target: ${{ github.workspace }}/ModLoader/out
@@ -580,7 +580,7 @@ jobs:
       # /SC2  OK =========================================
 
 #      - name: Copy SC2 format.js
-#        uses: Lyoko-Jeremie/js-copy-github-action@master
+#        uses: edabchann/js-copy-github-action@master
 #        with:
 #          one: "true"
 #          srcBase: ${{ github.workspace }}/SC2/build/twine2/sugarcube-2/
@@ -633,25 +633,25 @@ jobs:
           mkdir ${{ github.workspace }}/output
 
       - name: Copy html
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/DoL/
           source: ${{ github.workspace }}/DoL/Degrees of Lewdity VERSION.html.sc2patch.html.mod.html
           target: ${{ github.workspace }}/output
       - name: Copy html-compatibility
-        uses: Lyoko-Jeremie/js-copy-github-action@master
+        uses: edabchann/js-copy-github-action@master
         with:
           srcBase: ${{ github.workspace }}/DoL/
           source: ${{ github.workspace }}/DoL/Degrees of Lewdity VERSION.html.sc2patch.html.mod-polyfill.html
           target: ${{ github.workspace }}/output
 #      - name: Copy style
-#        uses: Lyoko-Jeremie/js-copy-github-action@master
+#        uses: edabchann/js-copy-github-action@master
 #        with:
 #          srcBase: ${{ github.workspace }}/DoL/
 #          source: ${{ github.workspace }}/DoL/style.css
 #          target: ${{ github.workspace }}/output
 #      - name: Copy img
-#        uses: Lyoko-Jeremie/js-copy-github-action@master
+#        uses: edabchann/js-copy-github-action@master
 #        with:
 #          srcBase: ${{ github.workspace }}/DoL/
 #          source: ${{ github.workspace }}/DoL/img/**/*
